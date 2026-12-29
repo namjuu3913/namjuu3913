@@ -21,25 +21,33 @@ Building low-latency local inference pipelines, C++/CUDA systems, and on-prem mu
 
 ---
 
-### Featured Demos — `deltaAnima`
+### Featured Demos
 
 <table>
   <tr>
-    <td width="50%" align="center">
+    <td width="33%" align="center">
       <a href="https://www.youtube.com/watch?v=4zXmSKqgxSU">
-        <img src="https://img.youtube.com/vi/4zXmSKqgxSU/hqdefault.jpg" alt="Voice chat and barge-in demo" width="100%" />
+        <img src="https://img.youtube.com/vi/4zXmSKqgxSU/hqdefault.jpg" alt="deltaAnima voice chat and barge-in demo" width="100%" />
       </a>
       <br />
-      <b>Real-Time Voice & Barge-in</b><br />
+      <b>deltaAnima — Voice & Barge-in</b><br />
       <sub><code>1.43s</code> p50 E2E · <code>105ms</code> TTFT · 100% Local</sub>
     </td>
-    <td width="50%" align="center">
+    <td width="33%" align="center">
       <a href="https://www.youtube.com/watch?v=Mw141ns6UOw">
-        <img src="https://img.youtube.com/vi/Mw141ns6UOw/hqdefault.jpg" alt="Autonomous Library of Ruina MCP gameplay" width="100%" />
+        <img src="https://img.youtube.com/vi/Mw141ns6UOw/hqdefault.jpg" alt="deltaAnima autonomous Library of Ruina MCP gameplay" width="100%" />
       </a>
       <br />
-      <b>Autonomous MCP Gameplay</b><br />
+      <b>deltaAnima — MCP Autoplay</b><br />
       <sub><i>Library of Ruina</i> state polling & live commentary</sub>
+    </td>
+    <td width="33%" align="center">
+      <a href="https://www.youtube.com/watch?v=LlMkRJD6vBc">
+        <img src="https://img.youtube.com/vi/LlMkRJD6vBc/hqdefault.jpg" alt="deltaAuxReflex VR mecha sim with local AI copilot" width="100%" />
+      </a>
+      <br />
+      <b>deltaAuxReflex — VR AI Copilot</b><br />
+      <sub>Voice HUD · Sub-100ms <code>OpenDecider</code> evasion</sub>
     </td>
   </tr>
 </table>
