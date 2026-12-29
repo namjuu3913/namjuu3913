@@ -6,7 +6,7 @@ CS student in Vancouver building **local AI inference pipelines**, **low-level C
 
 - **[deltaAnima](https://github.com/namjuu3913/deltaanima-public-docs)** — 100% local 3D voice AI avatar & autonomous agent pipeline (`1.43s` p50 E2E voice latency, `105ms` LLM TTFT on SGLang + custom C++20 SIMD emotion engine + *Library of Ruina* MCP gameplay).
 - **[deltaAuxReflex](https://github.com/namjuu3913/deltaAuxReflex-public)** — Open-source (Apache-2.0) Unity VR 6DoF mecha combat simulation integrating a DIY 8-channel OpenBCI/ESP32-S3 EEG pipeline and OpenDecider evasion logic.
-- **On-Premises AI Homelab** — Multi-node VMware ESXi / Proxmox cluster with segmented VLAN networking (FortiGate + Cisco) serving local LLM, STT, TTS, and RAG workloads.
+- **On-Premises AI Homelab** — Multi-node VMware vCenter/ESXi cluster with segmented VLAN networking (FortiGate + Cisco) serving local LLM, STT, TTS, and RAG workloads.
 
 #### Core Stack
 
